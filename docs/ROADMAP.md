@@ -1599,6 +1599,11 @@ Gaps found while using the app for real projects.
       holding it) isn't tried again, so the whole session runs on defaults and refuses every save:
       try the read again for a short while before giving up
       — claimed: NicolasBohn, branch bugfix/r2.9-config-read-retry
+- [ ] A website study can see what the person sees when signed in (#1178, #1277): the person signs
+      in once in a visible window (`web_site_sign_in`), the saved sign-in is reused by later opens of
+      that exact site (copied into the private profile, never changed by a capture), and
+      `web_site_sign_out` forgets it; the builder is told when the capture was signed in
+      — claimed: execsumo, branch feature/r2.9-signed-in-website-study
 
 ### R2.10 Pinned builds
 Owner: maintainers · Status: in progress
